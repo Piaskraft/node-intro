@@ -1,0 +1,122 @@
+[
+  {
+    "gender": "female",
+    "firstName": "Joanna",
+    "lastName": "Kowalski",
+    "age": 30
+  },
+  {
+    "gender": "female",
+    "firstName": "Monika",
+    "lastName": "Kowalski",
+    "age": 42
+  },
+  {
+    "gender": "male",
+    "firstName": "Kamil",
+    "lastName": "Zieliński",
+    "age": 18
+  },
+  {
+    "gender": "female",
+    "firstName": "Kasia",
+    "lastName": "Zieliński",
+    "age": 56
+  },
+  {
+    "gender": "male",
+    "firstName": "Paweł",
+    "lastName": "Kowalski",
+    "age": 61
+  },
+  {
+    "gender": "female",
+    "firstName": "Ewa",
+    "lastName": "Dąbrowski",
+    "age": 38
+  },
+  {
+    "gender": "male",
+    "firstName": "Jan",
+    "lastName": "Wójcik",
+    "age": 40
+  },
+  {
+    "gender": "male",
+    "firstName": "Marek",
+    "lastName": "Dąbrowski",
+    "age": 67
+  },
+  {
+    "gender": "female",
+    "firstName": "Kasia",
+    "lastName": "Wójcik",
+    "age": 68
+  },
+  {
+    "gender": "male",
+    "firstName": "Jan",
+    "lastName": "Kowalski",
+    "age": 65
+  },
+  {
+    "gender": "female",
+    "firstName": "Kasia",
+    "lastName": "Nowak",
+    "age": 60
+  },
+  {
+    "gender": "female",
+    "firstName": "Magda",
+    "lastName": "Lewandowski",
+    "age": 32
+  },
+  {
+    "gender": "female",
+    "firstName": "Karolina",
+    "lastName": "Kowalski",
+    "age": 22
+  },
+  {
+    "gender": "male",
+    "firstName": "Michał",
+    "lastName": "Lewandowski",
+    "age": 38
+  },
+  {
+    "gender": "male",
+    "firstName": "Piotr",
+    "lastName": "Wójcik",
+    "age": 41
+  },
+  {
+    "gender": "male",
+    "firstName": "Kamil",
+    "lastName": "Krawczyk",
+    "age": 63
+  },
+  {
+    "gender": "male",
+    "firstName": "Paweł",
+    "lastName": "Wójcik",
+    "age": 33
+  },
+  {
+    "gender": "male",
+    "firstName": "Kamil",
+    "lastName": "Dąbrowski",
+    "age": 43
+  },
+  {
+    "gender": "male",
+    "firstName": "Jan",
+    "lastName": "Nowak",
+    "age": 42
+  },
+  {
+    "gender": "male",
+    "firstName": "Piotr",
+    "lastName": "Wójcik",
+    "age": 56
+  }
+]
